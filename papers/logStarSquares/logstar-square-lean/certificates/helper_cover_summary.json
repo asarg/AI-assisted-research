@@ -1,0 +1,11 @@
+{
+  "entries": 1886,
+  "external_reader_histogram": {
+    "2": 1551,
+    "1": 122,
+    "0": 213
+  },
+  "nontrivial_extensions": 335,
+  "maximum_superassembly_size": 9,
+  "scope": "Untrusted search summary. Every typed inclusion and reader count is kernel-checked."
+}

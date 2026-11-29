@@ -1,0 +1,12 @@
+{
+  "two_reader_entries": 1551,
+  "block_count_histogram": {
+    "1": 1498,
+    "2": 23,
+    "3": 14,
+    "4": 12,
+    "5": 4
+  },
+  "maximum_blocks": 5,
+  "scope": "Data-generation summary; all semantic assertions are separately kernel-checked."
+}

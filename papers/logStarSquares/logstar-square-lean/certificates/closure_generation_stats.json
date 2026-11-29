@@ -1,0 +1,8577 @@
+{
+  "description": "Untrusted generation statistics; not a Lean proof premise.",
+  "total_pairs": 307304,
+  "outcomes": {
+    "subthreshold": 283964,
+    "overlap": 22318,
+    "accepted": 1022
+  },
+  "buckets": [
+    {
+      "glue": 0,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 1,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 2,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 3,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 4,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 5,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 6,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 7,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 8,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 9,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 10,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 11,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 12,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 13,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 14,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 15,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 16,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 17,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 18,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 19,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 20,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 21,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 22,
+      "pairs": 96,
+      "outcomes": {
+        "subthreshold": 96
+      }
+    },
+    {
+      "glue": 23,
+      "pairs": 64,
+      "outcomes": {
+        "subthreshold": 64
+      }
+    },
+    {
+      "glue": 24,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 25,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 26,
+      "pairs": 24,
+      "outcomes": {
+        "subthreshold": 24
+      }
+    },
+    {
+      "glue": 27,
+      "pairs": 24,
+      "outcomes": {
+        "subthreshold": 24
+      }
+    },
+    {
+      "glue": 28,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 29,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 30,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 31,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 32,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 33,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 34,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 35,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 36,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 37,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 38,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 39,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 40,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 41,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 42,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 43,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 44,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 45,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 46,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 47,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 48,
+      "pairs": 40,
+      "outcomes": {
+        "subthreshold": 40
+      }
+    },
+    {
+      "glue": 49,
+      "pairs": 40,
+      "outcomes": {
+        "subthreshold": 40
+      }
+    },
+    {
+      "glue": 50,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 51,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 52,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 53,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 54,
+      "pairs": 48,
+      "outcomes": {
+        "subthreshold": 28,
+        "overlap": 18,
+        "accepted": 2
+      }
+    },
+    {
+      "glue": 55,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 56,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 57,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 58,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 59,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 60,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 61,
+      "pairs": 138,
+      "outcomes": {
+        "subthreshold": 138
+      }
+    },
+    {
+      "glue": 62,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 63,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 64,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 65,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 66,
+      "pairs": 44,
+      "outcomes": {
+        "subthreshold": 44
+      }
+    },
+    {
+      "glue": 67,
+      "pairs": 504,
+      "outcomes": {
+        "accepted": 10,
+        "overlap": 494
+      }
+    },
+    {
+      "glue": 68,
+      "pairs": 504,
+      "outcomes": {
+        "accepted": 10,
+        "overlap": 494
+      }
+    },
+    {
+      "glue": 69,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 70,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 71,
+      "pairs": 504,
+      "outcomes": {
+        "accepted": 10,
+        "overlap": 494
+      }
+    },
+    {
+      "glue": 72,
+      "pairs": 504,
+      "outcomes": {
+        "accepted": 10,
+        "overlap": 494
+      }
+    },
+    {
+      "glue": 73,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 74,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 75,
+      "pairs": 504,
+      "outcomes": {
+        "accepted": 10,
+        "overlap": 494
+      }
+    },
+    {
+      "glue": 76,
+      "pairs": 504,
+      "outcomes": {
+        "accepted": 10,
+        "overlap": 494
+      }
+    },
+    {
+      "glue": 77,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 78,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 79,
+      "pairs": 504,
+      "outcomes": {
+        "accepted": 10,
+        "overlap": 494
+      }
+    },
+    {
+      "glue": 80,
+      "pairs": 504,
+      "outcomes": {
+        "accepted": 10,
+        "overlap": 494
+      }
+    },
+    {
+      "glue": 81,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 82,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 83,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 84,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 85,
+      "pairs": 42,
+      "outcomes": {
+        "subthreshold": 6,
+        "accepted": 4,
+        "overlap": 32
+      }
+    },
+    {
+      "glue": 86,
+      "pairs": 42,
+      "outcomes": {
+        "subthreshold": 6,
+        "accepted": 4,
+        "overlap": 32
+      }
+    },
+    {
+      "glue": 87,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "overlap": 10,
+        "accepted": 2
+      }
+    },
+    {
+      "glue": 88,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "overlap": 10,
+        "accepted": 2
+      }
+    },
+    {
+      "glue": 89,
+      "pairs": 36,
+      "outcomes": {
+        "subthreshold": 4,
+        "overlap": 28,
+        "accepted": 4
+      }
+    },
+    {
+      "glue": 90,
+      "pairs": 36,
+      "outcomes": {
+        "subthreshold": 4,
+        "overlap": 28,
+        "accepted": 4
+      }
+    },
+    {
+      "glue": 91,
+      "pairs": 128,
+      "outcomes": {
+        "subthreshold": 128
+      }
+    },
+    {
+      "glue": 92,
+      "pairs": 128,
+      "outcomes": {
+        "subthreshold": 128
+      }
+    },
+    {
+      "glue": 93,
+      "pairs": 832,
+      "outcomes": {
+        "subthreshold": 832
+      }
+    },
+    {
+      "glue": 94,
+      "pairs": 176,
+      "outcomes": {
+        "subthreshold": 176
+      }
+    },
+    {
+      "glue": 95,
+      "pairs": 176,
+      "outcomes": {
+        "subthreshold": 176
+      }
+    },
+    {
+      "glue": 96,
+      "pairs": 176,
+      "outcomes": {
+        "subthreshold": 176
+      }
+    },
+    {
+      "glue": 97,
+      "pairs": 176,
+      "outcomes": {
+        "subthreshold": 176
+      }
+    },
+    {
+      "glue": 98,
+      "pairs": 176,
+      "outcomes": {
+        "subthreshold": 176
+      }
+    },
+    {
+      "glue": 99,
+      "pairs": 176,
+      "outcomes": {
+        "subthreshold": 176
+      }
+    },
+    {
+      "glue": 100,
+      "pairs": 176,
+      "outcomes": {
+        "subthreshold": 176
+      }
+    },
+    {
+      "glue": 101,
+      "pairs": 176,
+      "outcomes": {
+        "subthreshold": 176
+      }
+    },
+    {
+      "glue": 102,
+      "pairs": 544,
+      "outcomes": {
+        "subthreshold": 544
+      }
+    },
+    {
+      "glue": 103,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 104,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 105,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 106,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 107,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 108,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 109,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 110,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 111,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 112,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 113,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 114,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 115,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 116,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 117,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 118,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 16
+      }
+    },
+    {
+      "glue": 119,
+      "pairs": 400,
+      "outcomes": {
+        "subthreshold": 400
+      }
+    },
+    {
+      "glue": 120,
+      "pairs": 936,
+      "outcomes": {
+        "subthreshold": 468,
+        "overlap": 456,
+        "accepted": 12
+      }
+    },
+    {
+      "glue": 121,
+      "pairs": 40,
+      "outcomes": {
+        "subthreshold": 40
+      }
+    },
+    {
+      "glue": 122,
+      "pairs": 40,
+      "outcomes": {
+        "subthreshold": 40
+      }
+    },
+    {
+      "glue": 123,
+      "pairs": 80,
+      "outcomes": {
+        "subthreshold": 14,
+        "overlap": 60,
+        "accepted": 6
+      }
+    },
+    {
+      "glue": 124,
+      "pairs": 80,
+      "outcomes": {
+        "subthreshold": 14,
+        "overlap": 60,
+        "accepted": 6
+      }
+    },
+    {
+      "glue": 125,
+      "pairs": 96,
+      "outcomes": {
+        "subthreshold": 96
+      }
+    },
+    {
+      "glue": 126,
+      "pairs": 32,
+      "outcomes": {
+        "subthreshold": 32
+      }
+    },
+    {
+      "glue": 127,
+      "pairs": 48,
+      "outcomes": {
+        "subthreshold": 48
+      }
+    },
+    {
+      "glue": 128,
+      "pairs": 48,
+      "outcomes": {
+        "subthreshold": 48
+      }
+    },
+    {
+      "glue": 129,
+      "pairs": 240,
+      "outcomes": {
+        "subthreshold": 240
+      }
+    },
+    {
+      "glue": 130,
+      "pairs": 104,
+      "outcomes": {
+        "subthreshold": 104
+      }
+    },
+    {
+      "glue": 131,
+      "pairs": 104,
+      "outcomes": {
+        "subthreshold": 104
+      }
+    },
+    {
+      "glue": 132,
+      "pairs": 104,
+      "outcomes": {
+        "subthreshold": 104
+      }
+    },
+    {
+      "glue": 133,
+      "pairs": 104,
+      "outcomes": {
+        "subthreshold": 104
+      }
+    },
+    {
+      "glue": 134,
+      "pairs": 104,
+      "outcomes": {
+        "subthreshold": 104
+      }
+    },
+    {
+      "glue": 135,
+      "pairs": 104,
+      "outcomes": {
+        "subthreshold": 104
+      }
+    },
+    {
+      "glue": 136,
+      "pairs": 104,
+      "outcomes": {
+        "subthreshold": 104
+      }
+    },
+    {
+      "glue": 137,
+      "pairs": 104,
+      "outcomes": {
+        "subthreshold": 104
+      }
+    },
+    {
+      "glue": 138,
+      "pairs": 252,
+      "outcomes": {
+        "subthreshold": 252
+      }
+    },
+    {
+      "glue": 139,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 140,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 141,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 142,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 143,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 144,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 145,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 146,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 147,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 148,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 149,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 150,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 151,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 152,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 153,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 154,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 155,
+      "pairs": 224,
+      "outcomes": {
+        "subthreshold": 224
+      }
+    },
+    {
+      "glue": 156,
+      "pairs": 30,
+      "outcomes": {
+        "subthreshold": 30
+      }
+    },
+    {
+      "glue": 157,
+      "pairs": 42,
+      "outcomes": {
+        "subthreshold": 42
+      }
+    },
+    {
+      "glue": 158,
+      "pairs": 544,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 540
+      }
+    },
+    {
+      "glue": 159,
+      "pairs": 544,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 540
+      }
+    },
+    {
+      "glue": 160,
+      "pairs": 544,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 540
+      }
+    },
+    {
+      "glue": 161,
+      "pairs": 544,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 540
+      }
+    },
+    {
+      "glue": 162,
+      "pairs": 544,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 540
+      }
+    },
+    {
+      "glue": 163,
+      "pairs": 544,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 540
+      }
+    },
+    {
+      "glue": 164,
+      "pairs": 544,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 540
+      }
+    },
+    {
+      "glue": 165,
+      "pairs": 544,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 540
+      }
+    },
+    {
+      "glue": 166,
+      "pairs": 48,
+      "outcomes": {
+        "subthreshold": 28,
+        "overlap": 18,
+        "accepted": 2
+      }
+    },
+    {
+      "glue": 167,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 168,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 169,
+      "pairs": 20,
+      "outcomes": {
+        "subthreshold": 20
+      }
+    },
+    {
+      "glue": 170,
+      "pairs": 26,
+      "outcomes": {
+        "subthreshold": 26
+      }
+    },
+    {
+      "glue": 171,
+      "pairs": 10,
+      "outcomes": {
+        "subthreshold": 10
+      }
+    },
+    {
+      "glue": 172,
+      "pairs": 1012,
+      "outcomes": {
+        "subthreshold": 52,
+        "overlap": 940,
+        "accepted": 20
+      }
+    },
+    {
+      "glue": 173,
+      "pairs": 132,
+      "outcomes": {
+        "subthreshold": 132
+      }
+    },
+    {
+      "glue": 174,
+      "pairs": 26,
+      "outcomes": {
+        "subthreshold": 26
+      }
+    },
+    {
+      "glue": 175,
+      "pairs": 10,
+      "outcomes": {
+        "subthreshold": 10
+      }
+    },
+    {
+      "glue": 176,
+      "pairs": 1012,
+      "outcomes": {
+        "subthreshold": 52,
+        "overlap": 940,
+        "accepted": 20
+      }
+    },
+    {
+      "glue": 177,
+      "pairs": 132,
+      "outcomes": {
+        "subthreshold": 132
+      }
+    },
+    {
+      "glue": 178,
+      "pairs": 70,
+      "outcomes": {
+        "subthreshold": 70
+      }
+    },
+    {
+      "glue": 179,
+      "pairs": 70,
+      "outcomes": {
+        "subthreshold": 70
+      }
+    },
+    {
+      "glue": 180,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 181,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 182,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 183,
+      "pairs": 20,
+      "outcomes": {
+        "subthreshold": 20
+      }
+    },
+    {
+      "glue": 184,
+      "pairs": 148,
+      "outcomes": {
+        "subthreshold": 148
+      }
+    },
+    {
+      "glue": 185,
+      "pairs": 1144,
+      "outcomes": {
+        "subthreshold": 184,
+        "accepted": 20,
+        "overlap": 940
+      }
+    },
+    {
+      "glue": 186,
+      "pairs": 24,
+      "outcomes": {
+        "subthreshold": 24
+      }
+    },
+    {
+      "glue": 187,
+      "pairs": 148,
+      "outcomes": {
+        "subthreshold": 148
+      }
+    },
+    {
+      "glue": 188,
+      "pairs": 1144,
+      "outcomes": {
+        "subthreshold": 184,
+        "accepted": 20,
+        "overlap": 940
+      }
+    },
+    {
+      "glue": 189,
+      "pairs": 24,
+      "outcomes": {
+        "subthreshold": 24
+      }
+    },
+    {
+      "glue": 190,
+      "pairs": 48,
+      "outcomes": {
+        "subthreshold": 48
+      }
+    },
+    {
+      "glue": 191,
+      "pairs": 140,
+      "outcomes": {
+        "subthreshold": 140
+      }
+    },
+    {
+      "glue": 192,
+      "pairs": 140,
+      "outcomes": {
+        "subthreshold": 140
+      }
+    },
+    {
+      "glue": 193,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 194,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 195,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 196,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 197,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 198,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 199,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "overlap": 10,
+        "accepted": 2
+      }
+    },
+    {
+      "glue": 200,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "overlap": 10,
+        "accepted": 2
+      }
+    },
+    {
+      "glue": 201,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 202,
+      "pairs": 10,
+      "outcomes": {
+        "subthreshold": 10
+      }
+    },
+    {
+      "glue": 203,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 204,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 205,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 206,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 207,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 208,
+      "pairs": 52,
+      "outcomes": {
+        "subthreshold": 52
+      }
+    },
+    {
+      "glue": 209,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 210,
+      "pairs": 52,
+      "outcomes": {
+        "subthreshold": 52
+      }
+    },
+    {
+      "glue": 211,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 212,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 213,
+      "pairs": 32,
+      "outcomes": {
+        "subthreshold": 32
+      }
+    },
+    {
+      "glue": 214,
+      "pairs": 68,
+      "outcomes": {
+        "subthreshold": 68
+      }
+    },
+    {
+      "glue": 215,
+      "pairs": 48,
+      "outcomes": {
+        "subthreshold": 48
+      }
+    },
+    {
+      "glue": 216,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 217,
+      "pairs": 32,
+      "outcomes": {
+        "subthreshold": 32
+      }
+    },
+    {
+      "glue": 218,
+      "pairs": 68,
+      "outcomes": {
+        "subthreshold": 68
+      }
+    },
+    {
+      "glue": 219,
+      "pairs": 48,
+      "outcomes": {
+        "subthreshold": 48
+      }
+    },
+    {
+      "glue": 220,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 221,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 222,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 223,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 224,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 225,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 226,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 227,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 228,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 229,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 230,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 231,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 232,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 233,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 234,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 235,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 236,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 237,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 238,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 239,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 240,
+      "pairs": 20,
+      "outcomes": {
+        "subthreshold": 20
+      }
+    },
+    {
+      "glue": 241,
+      "pairs": 20,
+      "outcomes": {
+        "subthreshold": 20
+      }
+    },
+    {
+      "glue": 242,
+      "pairs": 32,
+      "outcomes": {
+        "subthreshold": 32
+      }
+    },
+    {
+      "glue": 243,
+      "pairs": 32,
+      "outcomes": {
+        "subthreshold": 32
+      }
+    },
+    {
+      "glue": 244,
+      "pairs": 1116,
+      "outcomes": {
+        "subthreshold": 1116
+      }
+    },
+    {
+      "glue": 245,
+      "pairs": 1116,
+      "outcomes": {
+        "subthreshold": 1116
+      }
+    },
+    {
+      "glue": 246,
+      "pairs": 1400,
+      "outcomes": {
+        "subthreshold": 1400
+      }
+    },
+    {
+      "glue": 247,
+      "pairs": 1400,
+      "outcomes": {
+        "subthreshold": 1400
+      }
+    },
+    {
+      "glue": 248,
+      "pairs": 1900,
+      "outcomes": {
+        "subthreshold": 1900
+      }
+    },
+    {
+      "glue": 249,
+      "pairs": 1900,
+      "outcomes": {
+        "subthreshold": 1900
+      }
+    },
+    {
+      "glue": 250,
+      "pairs": 756,
+      "outcomes": {
+        "subthreshold": 756
+      }
+    },
+    {
+      "glue": 251,
+      "pairs": 756,
+      "outcomes": {
+        "subthreshold": 756
+      }
+    },
+    {
+      "glue": 252,
+      "pairs": 828,
+      "outcomes": {
+        "subthreshold": 828
+      }
+    },
+    {
+      "glue": 253,
+      "pairs": 828,
+      "outcomes": {
+        "subthreshold": 828
+      }
+    },
+    {
+      "glue": 254,
+      "pairs": 1560,
+      "outcomes": {
+        "subthreshold": 1560
+      }
+    },
+    {
+      "glue": 255,
+      "pairs": 1560,
+      "outcomes": {
+        "subthreshold": 1560
+      }
+    },
+    {
+      "glue": 256,
+      "pairs": 192,
+      "outcomes": {
+        "subthreshold": 12,
+        "accepted": 10,
+        "overlap": 170
+      }
+    },
+    {
+      "glue": 257,
+      "pairs": 192,
+      "outcomes": {
+        "subthreshold": 12,
+        "accepted": 10,
+        "overlap": 170
+      }
+    },
+    {
+      "glue": 258,
+      "pairs": 192,
+      "outcomes": {
+        "subthreshold": 12,
+        "accepted": 10,
+        "overlap": 170
+      }
+    },
+    {
+      "glue": 259,
+      "pairs": 192,
+      "outcomes": {
+        "subthreshold": 12,
+        "accepted": 10,
+        "overlap": 170
+      }
+    },
+    {
+      "glue": 260,
+      "pairs": 50,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 48
+      }
+    },
+    {
+      "glue": 261,
+      "pairs": 50,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 48
+      }
+    },
+    {
+      "glue": 262,
+      "pairs": 10560,
+      "outcomes": {
+        "subthreshold": 10560
+      }
+    },
+    {
+      "glue": 263,
+      "pairs": 15488,
+      "outcomes": {
+        "subthreshold": 15488
+      }
+    },
+    {
+      "glue": 264,
+      "pairs": 8800,
+      "outcomes": {
+        "subthreshold": 8800
+      }
+    },
+    {
+      "glue": 265,
+      "pairs": 18768,
+      "outcomes": {
+        "subthreshold": 18768
+      }
+    },
+    {
+      "glue": 266,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 267,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 268,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 269,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 270,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 271,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 272,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 273,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 274,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 275,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 276,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 277,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 278,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 279,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 280,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 281,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 282,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 283,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 284,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 285,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 286,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 287,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 288,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 289,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 290,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 291,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 292,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 293,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 294,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 295,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 296,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 297,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 298,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 299,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 300,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 301,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 302,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 303,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 304,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 305,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 306,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 307,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 308,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 309,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 310,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 311,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 312,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 313,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 314,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 315,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 316,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 317,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 318,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 319,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 320,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 321,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 322,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 323,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 324,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 325,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 326,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 327,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 328,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 329,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 330,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 331,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 332,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 333,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 334,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 335,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 336,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 337,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 338,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 339,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 340,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 341,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 342,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 343,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 344,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 345,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 346,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 347,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 348,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 349,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 350,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 351,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 352,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 353,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 354,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 355,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 356,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 357,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 358,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 359,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 360,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 361,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 362,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 363,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 364,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 365,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 366,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 367,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 368,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 369,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 370,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 371,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 372,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 373,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 374,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 375,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 376,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 377,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 378,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 379,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 380,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 381,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 382,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 383,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 384,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 385,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 386,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 387,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 388,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 389,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 390,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 391,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 392,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 393,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 394,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 395,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 396,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 397,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 398,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 399,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 400,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 401,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 402,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 403,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 404,
+      "pairs": 6,
+      "outcomes": {
+        "subthreshold": 6
+      }
+    },
+    {
+      "glue": 405,
+      "pairs": 6,
+      "outcomes": {
+        "subthreshold": 6
+      }
+    },
+    {
+      "glue": 406,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 407,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 408,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 409,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 410,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 411,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 412,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 413,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 414,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 415,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 416,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 417,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 418,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 419,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 420,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 421,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 422,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 423,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 424,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 425,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 426,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 427,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 428,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 429,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 430,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 431,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 432,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 433,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 434,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 435,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 436,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 437,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 438,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 439,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 440,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 441,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 442,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 443,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 444,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 445,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 446,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 447,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 448,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 449,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 450,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 451,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 452,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 453,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 454,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 455,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 456,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 457,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 458,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 459,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 460,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 461,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 462,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 463,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 464,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 465,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 466,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 467,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 468,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 469,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 470,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 471,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 472,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 473,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 474,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 475,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 476,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 477,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 478,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 479,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 480,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 481,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 482,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 483,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 484,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 485,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 486,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 487,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 488,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 489,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 490,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 491,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 492,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 493,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 494,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 495,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 496,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 497,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 498,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 499,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 500,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 501,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 502,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 503,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 504,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 505,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 506,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 507,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 508,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 509,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 510,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 511,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 512,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 513,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 514,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 515,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 516,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 517,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 518,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 519,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 520,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 521,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 522,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 523,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 524,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 525,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 526,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 527,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 528,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 529,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 530,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 531,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 532,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 533,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 534,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 535,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 536,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 537,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 538,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 539,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 540,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 541,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 542,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 543,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 544,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 545,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 546,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 547,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 548,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 549,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 550,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 551,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 552,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 553,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 554,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 555,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 556,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 557,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 558,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 559,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 560,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 561,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 562,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 563,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 564,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 565,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 566,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 567,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 568,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 569,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 570,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 571,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 572,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 573,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 574,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 575,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 576,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 577,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 578,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 579,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 580,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 581,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 582,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 583,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 584,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 585,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 586,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 587,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 588,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 589,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 590,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 591,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 592,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 593,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 594,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 595,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 596,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 597,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 598,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 599,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 600,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 601,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 602,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 603,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 604,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 605,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 606,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 607,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 608,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 609,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 610,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 611,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 612,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 613,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 614,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 615,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 616,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 617,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 618,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 619,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 620,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 621,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 622,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 623,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 624,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 625,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 626,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 627,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 628,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 629,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 630,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 631,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 632,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 633,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 634,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 635,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 636,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 637,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 638,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 639,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 640,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 641,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 642,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 643,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 644,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 645,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 646,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 647,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 648,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 649,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 650,
+      "pairs": 18,
+      "outcomes": {
+        "subthreshold": 18
+      }
+    },
+    {
+      "glue": 651,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 652,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 653,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 654,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 655,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 656,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 657,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 658,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 659,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 660,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 661,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 662,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 663,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 664,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 665,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 666,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 667,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 668,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 669,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 670,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 671,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 672,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 673,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 674,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 675,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 676,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 677,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 678,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 679,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 680,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 681,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 682,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 683,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 684,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 685,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 686,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 687,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 688,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 689,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 690,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 691,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 692,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 693,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 694,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 695,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 696,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 697,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 698,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 699,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 700,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 701,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 702,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 703,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 704,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 705,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 706,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 707,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 708,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 709,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 710,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 711,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 712,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 713,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 714,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 715,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 716,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 717,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 718,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 719,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 720,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 721,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 722,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 723,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 724,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 725,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 726,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 727,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 728,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 729,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 730,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 731,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 732,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 733,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 734,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 735,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 736,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 737,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 738,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 739,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 740,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 741,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 742,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 743,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 744,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 745,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 746,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 747,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 748,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 749,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 750,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 751,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 752,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 753,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 754,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 755,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 756,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 757,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 758,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 759,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 760,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 761,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 762,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 763,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 764,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 765,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 766,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 767,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 768,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 769,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 770,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 771,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 772,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 773,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 774,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 775,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 776,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 777,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 778,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 779,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 780,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 781,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 782,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 783,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 784,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 785,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 786,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 787,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 788,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 789,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 790,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 791,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 792,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 793,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 794,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 795,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 796,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 797,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 798,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 799,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 800,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 801,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 802,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 803,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 804,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 805,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 806,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 807,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 808,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 809,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 810,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 811,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 812,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 813,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 814,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 815,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 816,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 817,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 818,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 819,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 820,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 821,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 822,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 823,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 824,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 825,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 826,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 827,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 828,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 829,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 830,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 831,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 832,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 833,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 834,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 835,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 836,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 837,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 838,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 839,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 840,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 841,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 842,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 843,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 844,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 845,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 846,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 847,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 848,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 849,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 850,
+      "pairs": 8,
+      "outcomes": {
+        "subthreshold": 8
+      }
+    },
+    {
+      "glue": 851,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 852,
+      "pairs": 14904,
+      "outcomes": {
+        "subthreshold": 14904
+      }
+    },
+    {
+      "glue": 853,
+      "pairs": 16704,
+      "outcomes": {
+        "subthreshold": 16704
+      }
+    },
+    {
+      "glue": 854,
+      "pairs": 81600,
+      "outcomes": {
+        "subthreshold": 81600
+      }
+    },
+    {
+      "glue": 855,
+      "pairs": 12960,
+      "outcomes": {
+        "subthreshold": 12960
+      }
+    },
+    {
+      "glue": 856,
+      "pairs": 14112,
+      "outcomes": {
+        "subthreshold": 14112
+      }
+    },
+    {
+      "glue": 857,
+      "pairs": 57800,
+      "outcomes": {
+        "subthreshold": 57800
+      }
+    },
+    {
+      "glue": 858,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 859,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 860,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 861,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 862,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 863,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 864,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 865,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 866,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 867,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 868,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 869,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 870,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 871,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 872,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 873,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 874,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 875,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 876,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 877,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 878,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 879,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 880,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 881,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 882,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 883,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 884,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 885,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 886,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 887,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 888,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 889,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 890,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 891,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 892,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 893,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 894,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 895,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 896,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 897,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 898,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 899,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 900,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 901,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 902,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 903,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 904,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 905,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 906,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 907,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 908,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 909,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 910,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 911,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 912,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 913,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 914,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 915,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 916,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 917,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 918,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 919,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 920,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 921,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 922,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 923,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 924,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 925,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 926,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 927,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 928,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 929,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 930,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 931,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 932,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 933,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 934,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 935,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 936,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 937,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 938,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 939,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 940,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 941,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 942,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 943,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 944,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 945,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 946,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 947,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 948,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 949,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 950,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 951,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 952,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 953,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 954,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 955,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 956,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 957,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 958,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 959,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 960,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 961,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 962,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 963,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 964,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 965,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 966,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 967,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 968,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 969,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 970,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 971,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 972,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 973,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 974,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 975,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 976,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 977,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 978,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 979,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 980,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 981,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 982,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 983,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 984,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 985,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 986,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 987,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 988,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 989,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 990,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 991,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 992,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 993,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 994,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 995,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 996,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 997,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 998,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 999,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1000,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1001,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1002,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1003,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1004,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1005,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1006,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1007,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1008,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1009,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1010,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1011,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1012,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1013,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1014,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1015,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1016,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1017,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1018,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1019,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1020,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1021,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1022,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1023,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1024,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1025,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1026,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1027,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1028,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1029,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1030,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1031,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1032,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1033,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1034,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1035,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1036,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1037,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1038,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1039,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1040,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1041,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1042,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1043,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1044,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1045,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1046,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1047,
+      "pairs": 756,
+      "outcomes": {
+        "subthreshold": 756
+      }
+    },
+    {
+      "glue": 1048,
+      "pairs": 1400,
+      "outcomes": {
+        "subthreshold": 1400
+      }
+    },
+    {
+      "glue": 1049,
+      "pairs": 1044,
+      "outcomes": {
+        "subthreshold": 1044
+      }
+    },
+    {
+      "glue": 1050,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1051,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1052,
+      "pairs": 96,
+      "outcomes": {
+        "accepted": 6,
+        "overlap": 90
+      }
+    },
+    {
+      "glue": 1053,
+      "pairs": 96,
+      "outcomes": {
+        "accepted": 6,
+        "overlap": 90
+      }
+    },
+    {
+      "glue": 1054,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1055,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1056,
+      "pairs": 112,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 108
+      }
+    },
+    {
+      "glue": 1057,
+      "pairs": 112,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 108
+      }
+    },
+    {
+      "glue": 1058,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1059,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1060,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1061,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1062,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1063,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1064,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1065,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1066,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1067,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1068,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1069,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1070,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1071,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1072,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1073,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1074,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1075,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1076,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1077,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1078,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1079,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1080,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1081,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1082,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1083,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1084,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1085,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1086,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1087,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1088,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1089,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1090,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1091,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1092,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1093,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1094,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1095,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1096,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1097,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1098,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1099,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1100,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1101,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1102,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1103,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1104,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1105,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1106,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1107,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1108,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1109,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1110,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1111,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1112,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1113,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1114,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1115,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1116,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1117,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1118,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1119,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1120,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1121,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1122,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1123,
+      "pairs": 2,
+      "outcomes": {
+        "subthreshold": 2
+      }
+    },
+    {
+      "glue": 1124,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "overlap": 150,
+        "accepted": 10
+      }
+    },
+    {
+      "glue": 1125,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "overlap": 150,
+        "accepted": 10
+      }
+    },
+    {
+      "glue": 1126,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "overlap": 150,
+        "accepted": 10
+      }
+    },
+    {
+      "glue": 1127,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "overlap": 150,
+        "accepted": 10
+      }
+    },
+    {
+      "glue": 1128,
+      "pairs": 576,
+      "outcomes": {
+        "subthreshold": 20,
+        "accepted": 10,
+        "overlap": 546
+      }
+    },
+    {
+      "glue": 1129,
+      "pairs": 576,
+      "outcomes": {
+        "subthreshold": 20,
+        "accepted": 10,
+        "overlap": 546
+      }
+    },
+    {
+      "glue": 1130,
+      "pairs": 576,
+      "outcomes": {
+        "subthreshold": 20,
+        "accepted": 10,
+        "overlap": 546
+      }
+    },
+    {
+      "glue": 1131,
+      "pairs": 576,
+      "outcomes": {
+        "subthreshold": 20,
+        "accepted": 10,
+        "overlap": 546
+      }
+    },
+    {
+      "glue": 1132,
+      "pairs": 576,
+      "outcomes": {
+        "subthreshold": 20,
+        "accepted": 10,
+        "overlap": 546
+      }
+    },
+    {
+      "glue": 1133,
+      "pairs": 576,
+      "outcomes": {
+        "subthreshold": 20,
+        "accepted": 10,
+        "overlap": 546
+      }
+    },
+    {
+      "glue": 1134,
+      "pairs": 576,
+      "outcomes": {
+        "subthreshold": 20,
+        "accepted": 10,
+        "overlap": 546
+      }
+    },
+    {
+      "glue": 1135,
+      "pairs": 576,
+      "outcomes": {
+        "subthreshold": 20,
+        "accepted": 10,
+        "overlap": 546
+      }
+    },
+    {
+      "glue": 1136,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "accepted": 10,
+        "overlap": 150
+      }
+    },
+    {
+      "glue": 1137,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "accepted": 10,
+        "overlap": 150
+      }
+    },
+    {
+      "glue": 1138,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 1139,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 1140,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "accepted": 10,
+        "overlap": 150
+      }
+    },
+    {
+      "glue": 1141,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "accepted": 10,
+        "overlap": 150
+      }
+    },
+    {
+      "glue": 1142,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 1143,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 1144,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "accepted": 10,
+        "overlap": 150
+      }
+    },
+    {
+      "glue": 1145,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "accepted": 10,
+        "overlap": 150
+      }
+    },
+    {
+      "glue": 1146,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 1147,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 1148,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "accepted": 10,
+        "overlap": 150
+      }
+    },
+    {
+      "glue": 1149,
+      "pairs": 168,
+      "outcomes": {
+        "subthreshold": 8,
+        "accepted": 10,
+        "overlap": 150
+      }
+    },
+    {
+      "glue": 1150,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 1151,
+      "pairs": 16,
+      "outcomes": {
+        "subthreshold": 4,
+        "accepted": 2,
+        "overlap": 10
+      }
+    },
+    {
+      "glue": 1152,
+      "pairs": 36,
+      "outcomes": {
+        "subthreshold": 36
+      }
+    },
+    {
+      "glue": 1153,
+      "pairs": 36,
+      "outcomes": {
+        "subthreshold": 36
+      }
+    },
+    {
+      "glue": 1154,
+      "pairs": 28,
+      "outcomes": {
+        "subthreshold": 28
+      }
+    },
+    {
+      "glue": 1155,
+      "pairs": 28,
+      "outcomes": {
+        "subthreshold": 28
+      }
+    },
+    {
+      "glue": 1156,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 1157,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 1158,
+      "pairs": 28,
+      "outcomes": {
+        "subthreshold": 28
+      }
+    },
+    {
+      "glue": 1159,
+      "pairs": 28,
+      "outcomes": {
+        "subthreshold": 28
+      }
+    },
+    {
+      "glue": 1160,
+      "pairs": 42,
+      "outcomes": {
+        "subthreshold": 42
+      }
+    },
+    {
+      "glue": 1161,
+      "pairs": 42,
+      "outcomes": {
+        "subthreshold": 42
+      }
+    },
+    {
+      "glue": 1162,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 1163,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 1164,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1165,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1166,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1167,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 1168,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1169,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1170,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1171,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1172,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1173,
+      "pairs": 20,
+      "outcomes": {
+        "subthreshold": 20
+      }
+    },
+    {
+      "glue": 1174,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 1175,
+      "pairs": 6,
+      "outcomes": {
+        "subthreshold": 6
+      }
+    },
+    {
+      "glue": 1176,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 1177,
+      "pairs": 0,
+      "outcomes": {}
+    },
+    {
+      "glue": 1178,
+      "pairs": 78,
+      "outcomes": {
+        "subthreshold": 46,
+        "overlap": 30,
+        "accepted": 2
+      }
+    },
+    {
+      "glue": 1179,
+      "pairs": 12,
+      "outcomes": {
+        "subthreshold": 12
+      }
+    },
+    {
+      "glue": 1180,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1181,
+      "pairs": 8,
+      "outcomes": {
+        "accepted": 2,
+        "overlap": 6
+      }
+    },
+    {
+      "glue": 1182,
+      "pairs": 40,
+      "outcomes": {
+        "accepted": 4,
+        "overlap": 36
+      }
+    },
+    {
+      "glue": 1183,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 1184,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 1185,
+      "pairs": 4,
+      "outcomes": {
+        "subthreshold": 4
+      }
+    },
+    {
+      "glue": 1186,
+      "pairs": 78,
+      "outcomes": {
+        "subthreshold": 46,
+        "overlap": 30,
+        "accepted": 2
+      }
+    }
+  ]
+}
