@@ -1,0 +1,16 @@
+{
+  "scope": "Coordinate-base rigidity and actual pure-base production histories; mixed growth and square completion remain unproved.",
+  "build": "passed",
+  "axiom_audit": {
+    "log": "base_rigidity_axioms.log",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LogstarSquare/BaseGeometry.lean": "876b63450f9c1d877bdf6ee54cbd1fa7a80b2f7f9e930a916745311668aa0de0",
+    "LogstarSquare/BaseProduction.lean": "511eba58d411f4df6c476caf7bcc08e097f4870b972ae78d1614e8126f3b7e8e"
+  }
+}

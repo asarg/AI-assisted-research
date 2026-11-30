@@ -1,0 +1,44 @@
+{
+  "scope": "exact twenty adjacent child/output pairs, not full compiler composition",
+  "inventory_entries": 1886,
+  "child_labels": [
+    1,
+    20
+  ],
+  "output_labels": [
+    220,
+    239
+  ],
+  "pair_offset": 219,
+  "exceptional_child_pair": [
+    12,
+    13
+  ],
+  "exceptional_output_pair": [
+    231,
+    232
+  ],
+  "build": "passed",
+  "axioms": "propext Classical.choice Quot.sound only",
+  "fresh_kernel_replay": "interrupted by agent after time budget; build and axiom audit passed",
+  "files": [
+    {
+      "path": "/workspace/scratch/f194a0e6eb1c/output/logstar-square-lean/LogstarSquare/AdjacentInterface.lean",
+      "bytes": 10617,
+      "lines": 271,
+      "sha256": "fc5d8b7284fc65a11ddb6d4603ecc91a7514a4902571a43ec047b060c538c47d"
+    },
+    {
+      "path": "/workspace/scratch/f194a0e6eb1c/output/logstar-square-lean/LogstarSquare/FrozenAdjacentInterface.lean",
+      "bytes": 381543,
+      "lines": 9584,
+      "sha256": "3e1e01e11b4b52aed2c8dd63e8b1ab56ff03135136c866c1410a87aa23ae6cd4"
+    },
+    {
+      "path": "/workspace/scratch/f194a0e6eb1c/output/logstar-square-lean/scripts/generate_adjacent_interface.py",
+      "bytes": 4618,
+      "lines": 101,
+      "sha256": "457e452cf67dfa724e9fcbe1071a6a9b74175e6651e828bc89fa509c5f13d042"
+    }
+  ]
+}

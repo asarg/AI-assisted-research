@@ -1,0 +1,13 @@
+'LogstarSquare.Compiler.baseHorizontal_injective' depends on axioms: [propext, Quot.sound]
+'LogstarSquare.Compiler.baseVertical_injective' depends on axioms: [propext, Quot.sound]
+'LogstarSquare.Compiler.coordinateBaseTile_match_neighbor' depends on axioms: [propext, Quot.sound]
+'LogstarSquare.Compiler.positive_base_translated_cut_origins_eq' depends on axioms: [propext, Quot.sound]
+'LogstarSquare.Compiler.base_legal_merge_origins_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogstarSquare.Compiler.fullCompilerSystem_base_coordinate_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogstarSquare.Compiler.fullCompilerSystem_pure_base_located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogstarSquare.Compiler.compiledSystem_pure_base_located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogstarSquare.Compiler.compiledSystem_pure_base_coordinate_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

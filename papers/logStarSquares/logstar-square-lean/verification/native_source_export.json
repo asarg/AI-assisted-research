@@ -1,0 +1,26 @@
+{
+  "native_interval": [
+    332,
+    1388
+  ],
+  "native_types": 1056,
+  "decoded_glues": 859,
+  "rules_by_kind": {
+    "bottomLeft": 97,
+    "bottomRight": 97,
+    "downBit": 172,
+    "downBottomHeader": 96,
+    "downTopHeader": 84,
+    "initialBottom": 3,
+    "initialHeader": 3,
+    "stop": 4,
+    "topLeft": 89,
+    "topRight": 89,
+    "upBit": 157,
+    "upBottomHeader": 81,
+    "upTopHeader": 84
+  },
+  "system_sha256": "c81b8c0d6d68cab0faa82c9ff533c23746e9494821f1f9bc44102349218e9409",
+  "serialization_map_sha256": "c6cbc6795df1edf0f1946f15b4bcdefb2034692e069bac093ffccc1dc2cd7400",
+  "status": "Untrusted export. Kernel build required."
+}

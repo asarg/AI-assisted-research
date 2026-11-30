@@ -1,0 +1,8 @@
+{
+  "release": "v4.35.0",
+  "release_page": "https://github.com/leanprover/lean4/releases/tag/v4.35.0",
+  "official_asset": "https://github.com/leanprover/lean4/releases/download/v4.35.0/lean-4.35.0-linux.tar.zst",
+  "sha256": "7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d",
+  "commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "local_archive_verified": true
+}

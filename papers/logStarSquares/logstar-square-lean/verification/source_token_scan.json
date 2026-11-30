@@ -1,0 +1,14 @@
+{
+  "scope": "All 1272 Lean sources under LogstarSquare, with nested block comments, line comments and string literals removed before token matching.",
+  "searched_tokens": [
+    "sorry",
+    "admit",
+    "axiom",
+    "native_decide",
+    "unsafe",
+    "implemented_by",
+    "extern"
+  ],
+  "matches": [],
+  "status": "passed"
+}

@@ -1,0 +1,9 @@
+import LogstarSquare.ProductiveStrongAssembly
+import LogstarSquare.CurrentSameLevelHelper
+
+#print axioms LogstarSquare.Compiler.HasSquareDomain.length
+#print axioms LogstarSquare.Compiler.selected_producer_destination
+#print axioms LogstarSquare.Compiler.selectedSquareSystem_targetCover_of_root_targets
+#print axioms LogstarSquare.Compiler.selectedSquareSystem_strong_square_of_root_targets
+#print axioms LogstarSquare.Compiler.selectedSquareSystem_tile_bound
+#print axioms LogstarSquare.CurrentHistory.HostedHistory.same_level_free_helper

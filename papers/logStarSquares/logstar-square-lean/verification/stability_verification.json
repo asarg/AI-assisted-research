@@ -1,0 +1,40 @@
+{
+  "module": "LogstarSquare.Stability",
+  "source_sha256": "9c75c8c754600d57d309f79645b5381f44a313e2b5da01a4a794d0d0e0c7172d",
+  "build": {
+    "command": [
+      "lake",
+      "build",
+      "LogstarSquare.Stability"
+    ],
+    "returncode": 0
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "/tmp/StabilityAudit.lean"
+    ],
+    "returncode": 0,
+    "results_audited": 12,
+    "reported_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_replay": {
+    "command": [
+      "lake",
+      "env",
+      "leanchecker",
+      "--fresh",
+      "--verbose",
+      "LogstarSquare.Stability"
+    ],
+    "returncode": 0,
+    "output": "replaying LogstarSquare.Stability with --fresh\n"
+  },
+  "scope": "Generic full-cut stability theorem for every singleton-start producible assembly. Includes all imported foundational declarations, but excludes frozen inventory certificates."
+}

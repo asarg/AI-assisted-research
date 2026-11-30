@@ -1,0 +1,21 @@
+{
+  "file": "/workspace/scratch/f194a0e6eb1c/output/logstar-square-lean/LogstarSquare/CompilerInterface.lean",
+  "bytes": 15510,
+  "lines": 343,
+  "sha256": "ee4373dd206c4d4457b94bfc1dbadf12bf51fd26b70c7bfededc0b2e86c1a48d",
+  "build": "passed",
+  "axiom_audit": "all twelve selected results depend only on propext Classical.choice Quot.sound",
+  "scope": "full physical cut bridge, conditional on explicit block edge maps and adjacent strengths",
+  "main_theorems": [
+    "adjacent_contact_eq",
+    "adjacent_cut_eq",
+    "frozen_adjacent_cut_eq",
+    "frozen_adjacent_cut_eq_reverse",
+    "frozen_adjacent_no_legal_merge",
+    "frozen_adjacent_no_legal_merge_reverse",
+    "frozen_nonadjacent_cut_eq_zero",
+    "frozen_nonadjacent_no_legal_merge",
+    "frozen_distinct_no_legal_merge"
+  ],
+  "remaining_bridge": "instantiate ambient block-edge and strength maps for a complete concrete compiler; no square-growth or terminality theorem claimed"
+}

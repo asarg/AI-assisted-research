@@ -1,0 +1,73 @@
+{
+  "scope": "Concrete counterexample to a distinct-support-sites premise, not a counterexample to the construction",
+  "host_singleton_tile": {
+    "original": 563,
+    "compact": 482,
+    "name": "LEVEL_1:NATIVE_150",
+    "position": [
+      0,
+      1
+    ]
+  },
+  "private_hook_original_cells": [
+    [
+      0,
+      0,
+      406
+    ],
+    [
+      1,
+      0,
+      407
+    ],
+    [
+      1,
+      1,
+      408
+    ]
+  ],
+  "private_hook_compact_cells": [
+    [
+      0,
+      0,
+      325
+    ],
+    [
+      1,
+      0,
+      326
+    ],
+    [
+      1,
+      1,
+      327
+    ]
+  ],
+  "private_hook_inventory_entries": [
+    1806
+  ],
+  "union_inventory_entries": [
+    1841
+  ],
+  "support_ports": [
+    {
+      "position": [
+        0,
+        1
+      ],
+      "direction": "south",
+      "label": "LEVEL_1:HOST_CORNER_S_RED"
+    },
+    {
+      "position": [
+        0,
+        1
+      ],
+      "direction": "east",
+      "label": "LEVEL_1:HOST_CORNER_E_RED"
+    }
+  ],
+  "temperature": 11408,
+  "sigma": 5704,
+  "full_cut_strength": 11408
+}

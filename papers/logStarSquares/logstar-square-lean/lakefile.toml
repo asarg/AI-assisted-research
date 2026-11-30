@@ -1,0 +1,6 @@
+name = "logstar_square"
+version = "1.0.0"
+defaultTargets = ["LogstarSquare"]
+
+[[lean_lib]]
+name = "LogstarSquare"

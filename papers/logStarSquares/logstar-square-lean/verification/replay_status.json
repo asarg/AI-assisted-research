@@ -1,0 +1,15 @@
+{
+  "status": "interrupted",
+  "command": [
+    "lake",
+    "env",
+    "leanchecker",
+    "--fresh",
+    "--verbose",
+    "LogstarSquare"
+  ],
+  "completed": false,
+  "successful_exit_observed": false,
+  "last_observed_elapsed_seconds": 918,
+  "note": "Execution was interrupted. The verifier and replay processes were subsequently absent, and no completed fresh-replay summary was written. The separate project build and principal-theorem axiom audit had already passed. No successful fresh replay is claimed."
+}

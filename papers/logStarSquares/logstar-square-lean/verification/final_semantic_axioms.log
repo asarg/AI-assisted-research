@@ -1,0 +1,39 @@
+LogstarSquare.Compiler.logstar_square_exists {n : Nat} (hn : 0 < n) :
+  ∃ S,
+    S.tiles.size ≤ 506944 + 1549 * LogstarSquare.floorLogStar n ∧
+      S.tau = 16 * n ∧
+        LogstarSquare.PositiveGlues S ∧
+          LogstarSquare.StrongAssembly.StronglyAssembles S (LogstarSquare.Compiler.HasSquareDomain n) ∧
+            ∃ A, LogstarSquare.Terminal S A ∧ LogstarSquare.Compiler.HasSquareDomain n A
+LogstarSquare.Compiler.even_temperature_logstar_square_exists {n tau : Nat} (hn : 0 < n) (htau : 16 * n ≤ tau)
+  (heven : 2 ∣ tau) :
+  ∃ S,
+    S.tiles.size ≤ 506944 + 1549 * LogstarSquare.floorLogStar n ∧
+      S.tau = tau ∧
+        LogstarSquare.PositiveGlues S ∧
+          LogstarSquare.StrongAssembly.StronglyAssembles S (LogstarSquare.Compiler.HasSquareDomain n) ∧
+            ∃ A, LogstarSquare.Terminal S A ∧ LogstarSquare.Compiler.HasSquareDomain n A
+LogstarSquare.Compiler.every_producer_completes {n : Nat} (hn : 0 < n) {A : LogstarSquare.Assembly}
+  (hA : LogstarSquare.Producible (LogstarSquare.Compiler.strongSquareSystem n) A) :
+  ∃ B,
+    LogstarSquare.CompletionFromTarget.Growth (LogstarSquare.Compiler.strongSquareSystem n) A B ∧
+      LogstarSquare.Terminal (LogstarSquare.Compiler.strongSquareSystem n) B ∧
+        LogstarSquare.Compiler.HasSquareDomain n B
+LogstarSquare.Compiler.every_terminal_is_square {n : Nat} (hn : 0 < n) {A : LogstarSquare.Assembly}
+  (hA : LogstarSquare.Terminal (LogstarSquare.Compiler.strongSquareSystem n) A) :
+  LogstarSquare.Compiler.HasSquareDomain n A
+LogstarSquare.Compiler.every_producer_size_le {n : Nat} (hn : 0 < n) {A : LogstarSquare.Assembly}
+  (hA : LogstarSquare.Producible (LogstarSquare.Compiler.strongSquareSystem n) A) : List.length A ≤ n * n
+LogstarSquare.Compiler.strongSquareSystem_logstar_asymptotic :
+  ∃ C,
+    0 < C ∧
+      ∃ N,
+        ∀ (n : Nat), N ≤ n → (LogstarSquare.Compiler.strongSquareSystem n).tiles.size ≤ C * LogstarSquare.floorLogStar n
+'LogstarSquare.Compiler.logstar_square_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogstarSquare.CurrentHistory.all_actual_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogstarSquare.Compiler.selected_producer_destination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogstarSquare.CompletionFromTarget.complete_inside_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogstarSquare.Producible.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogstarSquare.Compiler.strongSquareSystem_logstar_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,40 @@
+{
+  "source": "/workspace/scratch/f194a0e6eb1c/output/logstar-square-lean/LogstarSquare/Namespace.lean",
+  "sha256": "60f6b0832d7b6a213117680f463937e3b63d5beafb48b714e2bd47c061fc2f3a",
+  "module": "LogstarSquare.Namespace",
+  "toolchain": "Lean 4.35.0",
+  "build": {
+    "command": "lake build LogstarSquare.Namespace",
+    "exit_code": 0
+  },
+  "axiom_audit": {
+    "script": "/tmp/NamespaceAudit.lean",
+    "exit_code": 0,
+    "theorems": [
+      "LogstarSquare.Namespace.Renaming.edge_eq",
+      "LogstarSquare.Namespace.Renaming.label_eq_iff",
+      "LogstarSquare.Namespace.Renaming.wellFormed_eq",
+      "LogstarSquare.Namespace.Renaming.contact_eq",
+      "LogstarSquare.Namespace.Renaming.bond_eq",
+      "LogstarSquare.Namespace.Renaming.cut_eq",
+      "LogstarSquare.Namespace.Renaming.legalMerge_iff",
+      "LogstarSquare.Namespace.Renaming.producible_up",
+      "LogstarSquare.Namespace.Renaming.producible_down",
+      "LogstarSquare.Namespace.Renaming.producible_iff",
+      "LogstarSquare.Namespace.Renaming.terminal_iff",
+      "LogstarSquare.Namespace.Renaming.inventory_exact",
+      "LogstarSquare.Namespace.Renaming.refl"
+    ],
+    "axioms_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_kernel_replay": {
+    "command": "lake env leanchecker --fresh --verbose LogstarSquare.Namespace",
+    "exit_code": 0,
+    "output": "replaying LogstarSquare.Namespace with --fresh"
+  },
+  "scope": "Generic null-preserving injective glue renaming; full physical cuts, singleton-start productions, and terminality. Concrete compiler namespace instantiation remains separate."
+}
