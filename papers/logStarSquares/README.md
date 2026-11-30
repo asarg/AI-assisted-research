@@ -8,7 +8,7 @@ The construction improves the $O(2^{\log^* N})$ upper bound of [Schweller, Winsl
 
 ## Contributions
 
-- **Human contributions — Robert Schweller:** posed and directed the research problem and participated in the iterative mathematical discussion that developed and refined the construction and its arguments. The human author is responsible for the mathematical claims and final presentation.
+- **Human contributions — The Authors:** posed and directed the research problem and participated in the iterative mathematical discussion that developed and refined the construction and its arguments. The human authors are responsible for the mathematical claims and final presentation.
 - **AI contributions — GPT-6 Astra:** contributed to developing and refining the construction and proof arguments through a collaborative back-and-forth with the human author, and assisted with the written exposition. The AI interaction was part of the research process. The companion materials make the resulting arguments and formal statements available for inspection.
 
 ## Files
