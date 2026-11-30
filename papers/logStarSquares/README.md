@@ -18,9 +18,6 @@ The construction improves the $O(2^{\log^* N})$ upper bound of [Schweller, Winsl
 | [logstar_2ham.pdf](logstar_2ham.pdf) | Concise illustrated overview, including the abstract, related work, construction comparison, and AI-use statement. |
 | [logstar_2ham_full_writeup.pdf](logstar_2ham_full_writeup.pdf) | Expanded 45-page research draft, *One Recursive Square Suffices*, with the detailed construction and additional lower-bound discussion. |
 | [logstar_square_lean.zip](logstar_square_lean.zip) | Lean source archive, including its own README, build instructions, theorem statements, and recorded verification results. Extracts to `logstar-square-lean/`. |
-| [main.tex](main.tex) and [references_added.bib](references_added.bib) | LaTeX source and bibliography for the concise overview. |
-| [figures/](figures/) | Original and modified construction schematics in PDF, SVG, and PNG formats. |
-| [make_figures.py](make_figures.py) and [BUILDING.md](BUILDING.md) | Figure-generation script and instructions for compiling the overview. |
 
 Start with `paper.pdf` for the construction's main idea and comparison with the earlier bound; use the full write-up and Lean archive for the detailed development.
 
