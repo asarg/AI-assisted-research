@@ -1,9 +1,0 @@
-import LogstarSquare.ParentEntryTransition
-
-#print axioms LogstarSquare.Compiler.higher_helper_entry_exact
-#print axioms LogstarSquare.RecursiveOccurrences.actual_parent_entry_record
-#print axioms LogstarSquare.RecursiveOccurrences.RecordedEntry.starts_unseeded_raw
-#print axioms LogstarSquare.CurrentHistory.HostedHistory.slots_inside_parent_target
-#print axioms LogstarSquare.RecursiveOccurrences.RecordedEntry.enter_hosted
-#print axioms LogstarSquare.CurrentHistory.HostedHistory.higher_free_helper
-#print axioms LogstarSquare.CurrentHistory.parent_entry_transition
