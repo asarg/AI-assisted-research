@@ -1,0 +1,692 @@
+{
+  "format": "ta-system/v1",
+  "title": "Burnout-2 line · 1 × 20",
+  "temperature": 1,
+  "burnout": 2,
+  "states": [
+    {
+      "id": "S",
+      "label": "S",
+      "color": "#e4b15f",
+      "role": "seed",
+      "glues": {}
+    },
+    {
+      "id": "G_1",
+      "label": "G1",
+      "color": "#609cc1",
+      "role": "passive",
+      "glues": {}
+    },
+    {
+      "id": "S_1",
+      "label": "S1",
+      "color": "#29a598",
+      "role": "digit",
+      "glues": {}
+    },
+    {
+      "id": "G_2",
+      "label": "G2",
+      "color": "#609cc1",
+      "role": "passive",
+      "glues": {}
+    },
+    {
+      "id": "S_2",
+      "label": "S2",
+      "color": "#29a598",
+      "role": "digit",
+      "glues": {}
+    },
+    {
+      "id": "G_3",
+      "label": "G3",
+      "color": "#609cc1",
+      "role": "passive",
+      "glues": {}
+    },
+    {
+      "id": "S_3",
+      "label": "S3",
+      "color": "#29a598",
+      "role": "digit",
+      "glues": {}
+    },
+    {
+      "id": "G_4",
+      "label": "G4",
+      "color": "#609cc1",
+      "role": "passive",
+      "glues": {}
+    },
+    {
+      "id": "S_4",
+      "label": "S4",
+      "color": "#29a598",
+      "role": "digit",
+      "glues": {}
+    },
+    {
+      "id": "C",
+      "label": "C",
+      "color": "#e87975",
+      "role": "signal",
+      "glues": {}
+    },
+    {
+      "id": "C^1",
+      "label": "C¹",
+      "color": "#dfaa47",
+      "role": "control",
+      "glues": {}
+    },
+    {
+      "id": "R_1",
+      "label": "R_1",
+      "color": "#a2bfc9",
+      "role": "fill",
+      "glues": {}
+    },
+    {
+      "id": "R_2",
+      "label": "R_2",
+      "color": "#a2bfc9",
+      "role": "fill",
+      "glues": {}
+    },
+    {
+      "id": "R_3",
+      "label": "R_3",
+      "color": "#a2bfc9",
+      "role": "fill",
+      "glues": {}
+    }
+  ],
+  "initialStates": [
+    "G_1",
+    "G_2",
+    "G_3",
+    "G_4",
+    "R_1",
+    "R_2",
+    "R_3"
+  ],
+  "affinities": [
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S_3",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S_4",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1",
+      "second": "S_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1",
+      "second": "S_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1",
+      "second": "S_3",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1",
+      "second": "S_4",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2",
+      "second": "S_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2",
+      "second": "S_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2",
+      "second": "S_3",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2",
+      "second": "S_4",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_3",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_3",
+      "second": "S_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_3",
+      "second": "S_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_3",
+      "second": "S_3",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_3",
+      "second": "S_4",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_3",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_3",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_4",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_4",
+      "second": "S_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_4",
+      "second": "S_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_4",
+      "second": "S_3",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_4",
+      "second": "S_4",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_4",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_4",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C",
+      "second": "S_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C",
+      "second": "S_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C",
+      "second": "S_3",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C",
+      "second": "S_4",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^1",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^1",
+      "second": "S_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^1",
+      "second": "S_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^1",
+      "second": "S_3",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^1",
+      "second": "S_4",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^1",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^1",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "G_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_1",
+      "second": "G_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1",
+      "second": "G_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_2",
+      "second": "G_3",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2",
+      "second": "G_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_3",
+      "second": "G_4",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_3",
+      "second": "G_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_1",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_1",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_2",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_2",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_3",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_3",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_4",
+      "second": "C",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_4",
+      "second": "C^1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_4",
+      "second": "R_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "R_1",
+      "second": "R_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "R_2",
+      "second": "R_3",
+      "strength": 1
+    }
+  ],
+  "transitions": [
+    {
+      "id": "start-check",
+      "orientation": "h",
+      "from": [
+        "G_3",
+        "G_4"
+      ],
+      "to": [
+        "G_3",
+        "C"
+      ]
+    },
+    {
+      "id": "check-2",
+      "orientation": "h",
+      "from": [
+        "G_2",
+        "C"
+      ],
+      "to": [
+        "C",
+        "C"
+      ]
+    },
+    {
+      "id": "check-3",
+      "orientation": "h",
+      "from": [
+        "G_3",
+        "C"
+      ],
+      "to": [
+        "C",
+        "C"
+      ]
+    },
+    {
+      "id": "check-first",
+      "orientation": "h",
+      "from": [
+        "G_1",
+        "C"
+      ],
+      "to": [
+        "C^1",
+        "C"
+      ]
+    },
+    {
+      "id": "seed-write",
+      "orientation": "h",
+      "from": [
+        "S",
+        "C^1"
+      ],
+      "to": [
+        "S",
+        "S_1"
+      ]
+    },
+    {
+      "id": "increment-1",
+      "orientation": "h",
+      "from": [
+        "S_1",
+        "C^1"
+      ],
+      "to": [
+        "S_1",
+        "S_2"
+      ]
+    },
+    {
+      "id": "increment-2",
+      "orientation": "h",
+      "from": [
+        "S_2",
+        "C^1"
+      ],
+      "to": [
+        "S_2",
+        "S_3"
+      ]
+    },
+    {
+      "id": "increment-3",
+      "orientation": "h",
+      "from": [
+        "S_3",
+        "C^1"
+      ],
+      "to": [
+        "S_3",
+        "S_4"
+      ]
+    },
+    {
+      "id": "copy-1",
+      "orientation": "h",
+      "from": [
+        "S_1",
+        "C"
+      ],
+      "to": [
+        "S_1",
+        "S_1"
+      ]
+    },
+    {
+      "id": "copy-2",
+      "orientation": "h",
+      "from": [
+        "S_2",
+        "C"
+      ],
+      "to": [
+        "S_2",
+        "S_2"
+      ]
+    },
+    {
+      "id": "copy-3",
+      "orientation": "h",
+      "from": [
+        "S_3",
+        "C"
+      ],
+      "to": [
+        "S_3",
+        "S_3"
+      ]
+    },
+    {
+      "id": "copy-4",
+      "orientation": "h",
+      "from": [
+        "S_4",
+        "C"
+      ],
+      "to": [
+        "S_4",
+        "S_4"
+      ]
+    }
+  ],
+  "seed": {
+    "state": "S",
+    "x": 0,
+    "y": 0
+  },
+  "metadata": {
+    "family": "line-b2-exact",
+    "paper": "Theorem 2 · Section 3.1",
+    "parameters": {
+      "N": 20,
+      "n": 4,
+      "b": 2,
+      "r": 3
+    },
+    "expected": {
+      "width": 20,
+      "height": 1
+    },
+    "description": "Base n = floor(√(N−1)) = 4. Build n² + 1 = 17 tiles, then append 3 passive tail tiles.",
+    "phases": [
+      "Grow a block",
+      "Check west",
+      "Increment and copy east",
+      "Append the passive tail"
+    ],
+    "nominalBurnout": 2
+  }
+}

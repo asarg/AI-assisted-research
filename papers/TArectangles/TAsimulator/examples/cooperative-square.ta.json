@@ -1,0 +1,17 @@
+{
+ "format":"ta-system/v1",
+ "title":"Cooperative 2 × 2 example",
+ "temperature":2,
+ "burnout":1,
+ "states":[{"id":"S","label":"Seed","color":"#e4b15f"},{"id":"E","color":"#4c85df"},{"id":"N","color":"#4c85df"},{"id":"F","color":"#29a598"},{"id":"G","color":"#af79dd"}],
+ "initialStates":["E","N","F"],
+ "seed":{"state":"S","x":0,"y":0},
+ "affinities":[
+  {"orientation":"h","first":"S","second":"E","strength":2},
+  {"orientation":"v","first":"N","second":"S","strength":2},
+  {"orientation":"h","first":"N","second":"F","strength":1},
+  {"orientation":"v","first":"F","second":"E","strength":1}
+ ],
+ "transitions":[{"id":"finish","orientation":"v","from":["F","E"],"to":["G","E"]}],
+ "metadata":{"expected":{"width":2,"height":2},"description":"Two unit affinities cooperate at the northeast corner; its final state change consumes one burnout."}
+}

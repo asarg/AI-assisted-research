@@ -1,0 +1,1511 @@
+{
+  "format": "ta-system/v1",
+  "title": "Recursive line · 1 × 9",
+  "temperature": 1,
+  "burnout": 4,
+  "states": [
+    {
+      "id": "S",
+      "label": "S",
+      "color": "#e4b15f",
+      "role": "seed",
+      "glues": {}
+    },
+    {
+      "id": "G_1",
+      "label": "G1",
+      "color": "#609cc1",
+      "role": "passive",
+      "glues": {}
+    },
+    {
+      "id": "G_2",
+      "label": "G2",
+      "color": "#609cc1",
+      "role": "passive",
+      "glues": {}
+    },
+    {
+      "id": "C^(1)",
+      "label": "C(1)",
+      "color": "#e87975",
+      "role": "signal",
+      "glues": {}
+    },
+    {
+      "id": "C-hat^(1)",
+      "label": "Ĉ(1)",
+      "color": "#dfaa47",
+      "role": "control",
+      "glues": {}
+    },
+    {
+      "id": "S_1^(1)",
+      "label": "S1(1)",
+      "color": "#29a598",
+      "role": "digit",
+      "glues": {}
+    },
+    {
+      "id": "S-hat_1^(1)",
+      "label": "Ŝ1(1)",
+      "color": "#af79dd",
+      "role": "activated",
+      "glues": {}
+    },
+    {
+      "id": "S_2^(1)",
+      "label": "S2(1)",
+      "color": "#29a598",
+      "role": "digit",
+      "glues": {}
+    },
+    {
+      "id": "S-hat_2^(1)",
+      "label": "Ŝ2(1)",
+      "color": "#af79dd",
+      "role": "activated",
+      "glues": {}
+    },
+    {
+      "id": "C^(2)",
+      "label": "C(2)",
+      "color": "#e87975",
+      "role": "signal",
+      "glues": {}
+    },
+    {
+      "id": "C-hat^(2)",
+      "label": "Ĉ(2)",
+      "color": "#dfaa47",
+      "role": "control",
+      "glues": {}
+    },
+    {
+      "id": "S_1^(2)",
+      "label": "S1(2)",
+      "color": "#29a598",
+      "role": "digit",
+      "glues": {}
+    },
+    {
+      "id": "S-hat_1^(2)",
+      "label": "Ŝ1(2)",
+      "color": "#af79dd",
+      "role": "activated",
+      "glues": {}
+    },
+    {
+      "id": "S_2^(2)",
+      "label": "S2(2)",
+      "color": "#29a598",
+      "role": "digit",
+      "glues": {}
+    },
+    {
+      "id": "S-hat_2^(2)",
+      "label": "Ŝ2(2)",
+      "color": "#af79dd",
+      "role": "activated",
+      "glues": {}
+    }
+  ],
+  "initialStates": [
+    "G_1",
+    "G_2"
+  ],
+  "affinities": [
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(1)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(1)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(1)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(1)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(1)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C^(2)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "C-hat^(2)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_1^(2)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S_2^(2)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S-hat_1^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S-hat_2^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S-hat_1^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_2^(2)",
+      "second": "S-hat_2^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S",
+      "second": "G_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_1",
+      "second": "G_2",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(1)",
+      "second": "G_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_1",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_1",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_2",
+      "second": "C^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_2",
+      "second": "C-hat^(1)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "S-hat_1^(2)",
+      "second": "G_1",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_1",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_1",
+      "second": "C-hat^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_2",
+      "second": "C^(2)",
+      "strength": 1
+    },
+    {
+      "orientation": "h",
+      "first": "G_2",
+      "second": "C-hat^(2)",
+      "strength": 1
+    }
+  ],
+  "transitions": [
+    {
+      "id": "start-level-1",
+      "orientation": "h",
+      "from": [
+        "G_1",
+        "G_2"
+      ],
+      "to": [
+        "G_1",
+        "C-hat^(1)"
+      ]
+    },
+    {
+      "id": "start-level-2",
+      "orientation": "h",
+      "from": [
+        "S_2^(1)",
+        "S-hat_2^(1)"
+      ],
+      "to": [
+        "S_2^(1)",
+        "C-hat^(2)"
+      ]
+    },
+    {
+      "id": "check-1-G_1-C^(1)",
+      "orientation": "h",
+      "from": [
+        "G_1",
+        "C^(1)"
+      ],
+      "to": [
+        "C^(1)",
+        "C^(1)"
+      ]
+    },
+    {
+      "id": "check-1-G_1-C-hat^(1)",
+      "orientation": "h",
+      "from": [
+        "G_1",
+        "C-hat^(1)"
+      ],
+      "to": [
+        "C^(1)",
+        "C-hat^(1)"
+      ]
+    },
+    {
+      "id": "seed-write-1",
+      "orientation": "h",
+      "from": [
+        "S",
+        "C^(1)"
+      ],
+      "to": [
+        "S",
+        "S_1^(1)"
+      ]
+    },
+    {
+      "id": "start-child-1-2-1",
+      "orientation": "h",
+      "from": [
+        "S-hat_1^(2)",
+        "C^(1)"
+      ],
+      "to": [
+        "S-hat_1^(2)",
+        "S_1^(1)"
+      ]
+    },
+    {
+      "id": "increment-1-1",
+      "orientation": "h",
+      "from": [
+        "S-hat_1^(1)",
+        "C^(1)"
+      ],
+      "to": [
+        "S-hat_1^(1)",
+        "S_2^(1)"
+      ]
+    },
+    {
+      "id": "copy-1-1",
+      "orientation": "h",
+      "from": [
+        "S_1^(1)",
+        "C^(1)"
+      ],
+      "to": [
+        "S_1^(1)",
+        "S_1^(1)"
+      ]
+    },
+    {
+      "id": "mark-end-1-1",
+      "orientation": "h",
+      "from": [
+        "S_1^(1)",
+        "C-hat^(1)"
+      ],
+      "to": [
+        "S_1^(1)",
+        "S-hat_1^(1)"
+      ]
+    },
+    {
+      "id": "copy-1-2",
+      "orientation": "h",
+      "from": [
+        "S_2^(1)",
+        "C^(1)"
+      ],
+      "to": [
+        "S_2^(1)",
+        "S_2^(1)"
+      ]
+    },
+    {
+      "id": "mark-end-1-2",
+      "orientation": "h",
+      "from": [
+        "S_2^(1)",
+        "C-hat^(1)"
+      ],
+      "to": [
+        "S_2^(1)",
+        "S-hat_2^(1)"
+      ]
+    },
+    {
+      "id": "check-2-S_1^(1)-C^(2)",
+      "orientation": "h",
+      "from": [
+        "S_1^(1)",
+        "C^(2)"
+      ],
+      "to": [
+        "C^(2)",
+        "C^(2)"
+      ]
+    },
+    {
+      "id": "check-2-S_1^(1)-C-hat^(2)",
+      "orientation": "h",
+      "from": [
+        "S_1^(1)",
+        "C-hat^(2)"
+      ],
+      "to": [
+        "C^(2)",
+        "C-hat^(2)"
+      ]
+    },
+    {
+      "id": "check-2-S-hat_1^(1)-C^(2)",
+      "orientation": "h",
+      "from": [
+        "S-hat_1^(1)",
+        "C^(2)"
+      ],
+      "to": [
+        "C^(2)",
+        "C^(2)"
+      ]
+    },
+    {
+      "id": "check-2-S-hat_1^(1)-C-hat^(2)",
+      "orientation": "h",
+      "from": [
+        "S-hat_1^(1)",
+        "C-hat^(2)"
+      ],
+      "to": [
+        "C^(2)",
+        "C-hat^(2)"
+      ]
+    },
+    {
+      "id": "check-2-S_2^(1)-C^(2)",
+      "orientation": "h",
+      "from": [
+        "S_2^(1)",
+        "C^(2)"
+      ],
+      "to": [
+        "C^(2)",
+        "C^(2)"
+      ]
+    },
+    {
+      "id": "check-2-S_2^(1)-C-hat^(2)",
+      "orientation": "h",
+      "from": [
+        "S_2^(1)",
+        "C-hat^(2)"
+      ],
+      "to": [
+        "C^(2)",
+        "C-hat^(2)"
+      ]
+    },
+    {
+      "id": "seed-write-2",
+      "orientation": "h",
+      "from": [
+        "S",
+        "C^(2)"
+      ],
+      "to": [
+        "S",
+        "S_1^(2)"
+      ]
+    },
+    {
+      "id": "increment-2-1",
+      "orientation": "h",
+      "from": [
+        "S-hat_1^(2)",
+        "C^(2)"
+      ],
+      "to": [
+        "S-hat_1^(2)",
+        "S_2^(2)"
+      ]
+    },
+    {
+      "id": "copy-2-1",
+      "orientation": "h",
+      "from": [
+        "S_1^(2)",
+        "C^(2)"
+      ],
+      "to": [
+        "S_1^(2)",
+        "S_1^(2)"
+      ]
+    },
+    {
+      "id": "mark-end-2-1",
+      "orientation": "h",
+      "from": [
+        "S_1^(2)",
+        "C-hat^(2)"
+      ],
+      "to": [
+        "S_1^(2)",
+        "S-hat_1^(2)"
+      ]
+    },
+    {
+      "id": "copy-2-2",
+      "orientation": "h",
+      "from": [
+        "S_2^(2)",
+        "C^(2)"
+      ],
+      "to": [
+        "S_2^(2)",
+        "S_2^(2)"
+      ]
+    },
+    {
+      "id": "mark-end-2-2",
+      "orientation": "h",
+      "from": [
+        "S_2^(2)",
+        "C-hat^(2)"
+      ],
+      "to": [
+        "S_2^(2)",
+        "S-hat_2^(2)"
+      ]
+    }
+  ],
+  "seed": {
+    "state": "S",
+    "x": 0,
+    "y": 0
+  },
+  "metadata": {
+    "family": "line-recursive",
+    "paper": "Theorem 3 · Section 3.2; Appendix A.1",
+    "parameters": {
+      "n": 2,
+      "N": 9,
+      "b": 4,
+      "h": 2,
+      "static": false
+    },
+    "expected": {
+      "width": 9,
+      "height": 1
+    },
+    "description": "Each of 2 counting levels repeats its child 2 times. N = n^(h+1) + 1 = 9; every non-seed tile changes at most 2h = 4 times.",
+    "phases": [
+      "Grow a block",
+      "Check west at the current level",
+      "Count and copy east",
+      "Return to the next level"
+    ],
+    "nominalBurnout": 4
+  }
+}
